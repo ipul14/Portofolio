@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muchamad Nur Syaifulrahman — Airport Operation Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --accent: #1B3A4B;
+    --accent-soft: #E8EFF2;
+    --text: #1A1A18;
+    --text-light: #6B6B65;
+    --highlight: #C9A84C;
+  }
+  
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #FAFAF8;
+    color: var(--text);
+    line-height: 1.7;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(250, 250, 248, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #E8E6E0;
+    padding: 1rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .nav-links a {
+    margin-left: 2rem;
+    text-decoration: none;
+    color: var(--text-light);
+    font-weight: 500;
+  }
+  .nav-links a:hover { color: var(--accent); }
+
+  /* HERO - Tanpa Logo Pesawat */
+  #hero {
+    padding-top: 140px;
+    padding-bottom: 100px;
+    text-align: center;
+    border-bottom: 1px solid #E8E6E0;
+  }
+  .hero-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 5vw, 4.2rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+  }
+  .hero-tagline {
+    font-size: 1.15rem;
+    color: var(--text-light);
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+  }
+
+  /* Section Style */
+  section {
+    padding: 5rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .section-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #6B6B65;
+    margin-bottom: 0.5rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    #hero { padding-top: 100px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Muchamad Nur Syaifulrahman</a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#timeline">Career</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-badge" style="display:inline-flex; align-items:center; gap:8px; background:#E8EFF2; color:#1B3A4B; padding:6px 16px; border-radius:30px; font-size:0.85rem; margin-bottom:1rem;">
+    PT. Indonesia Weda Bay Industrial Park
+  </div>
+  <h1 class="hero-name">Muchamad Nur Syaifulrahman</h1>
+  <p class="hero-tagline">
+    Airport Operation Management • Apron Movement Control Officer<br>
+    Dedicated to building safer, smarter, and more efficient airport operations.
+  </p>
+  <a href="#projects" class="btn-primary">Lihat Projects Saya</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <p class="section-label">ABOUT ME</p>
+  <h2 class="section-title">Where aviation meets innovation.</h2>
+  <p style="font-size:1.1rem; color:#6B6B65; max-width:700px;">
+    Saya adalah profesional manajemen bandara yang fokus pada operasional airport, Apron Movement Control (AMC), dan pengembangan sistem operasional berbasis data. 
+    Dengan pengalaman mengendalikan pergerakan pesawat, monitoring apron real-time, koordinasi ground handling, dan pengawasan operasional terminal.
+  </p>
+</section>
+
+<!-- PROJECTS, SKILLS, TIMELINE, CONTACT -->
+<!-- (Anda bisa copy bagian ini dari file portfolio lama Anda) -->
+
+<footer style="text-align:center; padding:3rem; color:#999; font-size:0.9rem;">
+  © 2026 Muchamad Nur Syaifulrahman • Airport Operation Management
+</footer>
+
+</body>
+</html>
